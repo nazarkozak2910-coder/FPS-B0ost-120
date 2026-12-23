@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "fpsboost120",
   "version": "${version}",
-  "name": "FPS-BOots-120m",
-  "description": "FPS optimization mod",
+  "name": "FPS Boost 120",
+  "description": "FPS optimization and visual effects",
   "environment": "client",
   "entrypoints": {
     "client": [
