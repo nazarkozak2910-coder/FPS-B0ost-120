@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsboost120",
+  "version": "${version}",
+  "name": "FPS-BOots-120m",
+  "description": "FPS optimization mod",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fpsboost120.FPSBoost"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
